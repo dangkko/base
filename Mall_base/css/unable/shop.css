@@ -429,10 +429,11 @@ html[lang="th"] [data-shop-list="default"] > li > a .price i:after{content:'р╕зр
 .area_shopList [data-category-location="tab"] .web li a:after{content:''; opacity:0.5; display:none; position:absolute; top:50%; right:10rem; width:16rem; height:15rem; margin-top:-7rem; background:url(../../images/shop/sp_shop.png) no-repeat -184rem 0rem; background-size:200rem 200rem; transform:rotate(0deg); transition:all 0.3s ease 0s;}
 .area_shopList [data-category-location="tab"] .web li.sub > a:after{display:block;}
 .area_shopList [data-category-location="tab"] .web > li{display:inline-block; position:relative; width:20%; box-sizing:border-box; padding-left:30rem; margin-bottom:20rem; font-size:15rem;}
-.area_shopList [data-category-location="tab"] .web > li > a{padding:10rem 30rem 10rem 10rem; background:#fff; border:1rem solid #cfcece; letter-spacing:-0.5rem; word-break:keep-all; transition:all 0.3s ease 0s;}
+.area_shopList [data-category-location="tab"] .web > li > a{padding:10rem; background:#fff; border:1rem solid #cfcece; letter-spacing:-0.5rem; word-break:keep-all; transition:all 0.3s ease 0s;}
 .area_shopList [data-category-location="tab"] .web > li > a:hover,
 .area_shopList [data-category-location="tab"] .web > li > a.active{background:#f5f5f5;}
 .area_shopList [data-category-location="tab"] .web > li > a.active:after{opacity:1; transform:rotate(180deg);}
+.area_shopList [data-category-location="tab"] .web > li:has( ul) > a{padding-right:30rem;}
 .area_shopList [data-category-location="tab"] .web > li > ul{display:none; position:absolute; top:37rem; left:30rem; z-index:70; width:calc(100% - 30rem); box-sizing:border-box; padding:15rem; background:#fff; border:1rem solid #cfcece; border-top-width:0rem;}
 .area_shopList [data-category-location="tab"] .web > li > ul li a{text-align:left;}
 .area_shopList [data-category-location="tab"] .web > li > ul > li{position:relative;}
